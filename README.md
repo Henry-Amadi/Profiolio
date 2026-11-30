@@ -1,6 +1,6 @@
 # Henry Amadi - Portfolio Website
 
-A modern, responsive portfolio website showcasing Henry Amadi's expertise as a Computer Science graduate specializing in data analysis, IT support, and technology solutions. Built with HTML, CSS, and JavaScript featuring smooth animations, dark/light theme toggle, and interactive elements.
+A modern, responsive portfolio website showcasing Henry Amadi Chituga's work as a Computer Science graduate and full-stack web developer, with ecommerce experience and an interest in Shopify-focused roles. Built with HTML, CSS, and JavaScript featuring smooth animations, dark/light theme toggle, and interactive elements.
 
 ## 🚀 Features
 
@@ -34,10 +34,12 @@ HENRY AMADI - Portfolio/
 │   │   └── README.md      # Icon guidelines
 │   └── cv/                # CV/Resume files
 │       ├── henry-cv.pdf   # CV in PDF format
+│       ├── Henry_Amadi_Chituga_CV.pdf
 │       ├── henry-cv.docx  # CV in Word format
 │       └── README.md      # CV guidelines
 ├── cv documentt/           # Additional CV documents
-│   └── HENRY AMADI.docx   # Main CV document
+│   ├── HENRY AMADI.docx
+│   └── Henry_Amadi_Chituga_CV.pdf
 ├── robots.txt             # SEO robots file
 ├── sitemap.xml            # Search engine sitemap
 ├── schema.json            # Structured data for SEO
@@ -51,42 +53,46 @@ HENRY AMADI - Portfolio/
    - Personal information and contact details
    - Professional experience and education timeline
    - Skills and technology stack
-   - Project showcases and achievements
+   - Project showcases
    - CV download functionality
 3. **Update Images**: Replace placeholder images with actual project screenshots
-4. **Update CV**: Replace `assets/cv/henry-cv.pdf` with the latest CV version
+4. **Update CV**: Keep `assets/cv/henry-cv.pdf` and `cv documentt/Henry_Amadi_Chituga_CV.pdf` in sync with the latest CV
 5. **Test Locally**: Open `index.html` in your browser
 6. **Deploy**: Upload to your web hosting service
 
 ## 🎨 Customization Guide
 
 ### Personal Information
-The portfolio is already customized with Henry Amadi's information:
-- **Name**: Henry Amadi
-- **Email**: Amadichituga@hotmail.com
-- **Phone**: +44(0)7471796394
+The portfolio is customized with Henry Amadi Chituga's information:
+- **Name**: Henry Amadi Chituga
+- **Email**: amadichituga@hotmail.com
+- **Phone**: +44 7471 796394
 - **Location**: Birmingham, UK
-- **Status**: Computer Science Graduate (Available for work)
+- **GitHub**: https://github.com/Henry-Amadi
+- **LinkedIn**: https://www.linkedin.com/in/henry-amadi
+- **Portfolio**: https://henry-amadi.github.io/Profiolio/
+- **Status**: Web developer, available for work
 
 ### Professional Experience
 Current work history includes:
-- **Data Analyst & Administrative Support** at Ayokunle Creative Studio (Sep 2024 – Present)
-- **Customer Service & Front-of-House Assistant** at NEC Birmingham (Jan 2022 – Aug 2024)
-- **IT & Helpdesk Support Analyst** at De Experience Global Limited (Jan 2019 – Dec 2021)
+- **General Operative** at Artifex Interior Systems Limited, Birmingham area, UK (May 2026 – Present)
+- **Customer Service / Hospitality Assistant** at Unique Venue / Wilson Vale (Sep 2025 – Present)
+- **Helpdesk Support Analyst** at De-experience Global Limited, Remote (Jul 2024 – Sep 2024)
 
-### Education & Certifications
-- **BSc Computer Science** - Birmingham City University (Sept 2022 – June 2025) - Grade: 2:1
-- **Foundation in Film and Technology/Computing Networks** - Birmingham City University International College (Jan 2022 – Aug 2022)
-- **Google Data Analytics Professional Certificate** (2023)
-- **Cisco Networking Certification** (2023)
+### Education
+- **BSc (Hons) Computer Science – 2:1** - Birmingham City University (Sep 2022 – Jul 2025)
+- **Foundation Year** - Birmingham City International College (Jan 2022 – Aug 2022)
 
 ### Skills & Technologies
-The portfolio showcases expertise in:
-- **Data Analysis**: Python, SQL, Excel, Power BI
-- **IT Support**: Active Directory, Microsoft 365, Technical Troubleshooting
-- **Programming**: JavaScript, HTML, CSS, Kotlin, Java, Android Development
-- **Tools**: Git, Linux, JIRA, Confluence
-- **Soft Skills**: Customer Service, Communication, Problem Solving
+The portfolio showcases experience in:
+- **Web Development**: HTML, CSS, JavaScript, PHP, Bootstrap, responsive web interfaces
+- **Backend Development**: Node.js, Express.js, Firebase Authentication, session management, real-time application logic
+- **Databases**: MySQL, Cloud Firestore, Firebase Realtime Database
+- **Ecommerce & Payments**: Customer-facing ecommerce development, Stripe and PayPal integration
+- **Cloud & Platforms**: Firebase, Google Cloud Platform, AWS
+- **Development Tools**: Git, GitHub, Visual Studio Code, debugging, testing, version control
+- **Programming**: Python, JavaScript, Java, C++, PHP, XML
+- **Customer & Technical Support**: Technical troubleshooting, Microsoft 365, Active Directory
 
 ## 🌐 Deployment Options
 
@@ -94,7 +100,7 @@ The portfolio showcases expertise in:
 1. Create a GitHub repository
 2. Upload all files to the repository
 3. Enable GitHub Pages in repository settings
-4. Your site will be available at `https://username.github.io/repository-name`
+4. The live site is available at `https://henry-amadi.github.io/Profiolio/`
 
 ### Netlify
 1. Drag and drop the project folder to Netlify
@@ -161,10 +167,13 @@ The portfolio showcases expertise in:
 
 ## 📞 Contact Information
 
-**Henry Amadi**
-- **Email**: Amadichituga@hotmail.com
-- **Phone**: +44(0)7471796394
+**Henry Amadi Chituga**
+- **Email**: amadichituga@hotmail.com
+- **Phone**: +44 7471 796394
 - **Location**: Birmingham, UK
+- **GitHub**: https://github.com/Henry-Amadi
+- **LinkedIn**: https://www.linkedin.com/in/henry-amadi
+- **Portfolio**: https://henry-amadi.github.io/Profiolio/
 - **Status**: Available for work opportunities
 
 The portfolio includes direct contact information and CV download functionality. No contact form setup is required as the information is displayed directly on the website.
@@ -176,7 +185,7 @@ The website uses CSS custom properties for easy theming:
 ```css
 :root {
     --primary-color: #6366f1;    /* Indigo */
-    --secondary-color: #10b981;  /* Emerald */
+    --secondary-color: rgb(16, 185, 129);  /* Emerald */
     --accent-color: #f59e0b;     /* Amber */
     --text-primary: #1f2937;     /* Dark Gray */
     --text-secondary: #6b7280;   /* Medium Gray */
@@ -188,18 +197,16 @@ The website uses CSS custom properties for easy theming:
 
 ## 🏆 Key Achievements
 
-- **95% First-Contact Resolution Rate** in IT support
-- **98% Customer Satisfaction Score** in customer service
-- **50+ Weekly Support Tickets** resolved efficiently
-- **Google Data Analytics Professional Certificate** (2023)
-- **Cisco Networking Certification** (2023)
-- **BSc Computer Science - 2:1 Grade** (Expected 2025)
+- **95% First-Contact Resolution Rate** in technical support
+- **50+ Weekly Support Cases** resolved
+- **30% Onboarding Time Reduction** through process improvements
+- **BSc (Hons) Computer Science - 2:1** (Jul 2025)
 
 ## 🎯 Target Audience
 
 This portfolio is designed for:
-- **Recruiters** looking for Computer Science graduates
-- **Employers** seeking data analysts and IT support professionals
+- **Recruiters** looking for Computer Science graduates and web developers
+- **Employers** seeking full-stack, ecommerce or Shopify-focused developers
 - **HR Teams** evaluating technical candidates
 - **Networking** opportunities in the tech industry
 
@@ -213,10 +220,12 @@ Contributions are welcome! Please feel free to submit a Pull Request for improve
 
 ## 📧 Support
 
-For questions about this portfolio or Henry Amadi's services, please contact:
-- **Email**: Amadichituga@hotmail.com
-- **Phone**: +44(0)7471796394
+For questions about this portfolio or Henry Amadi's work, please contact:
+- **Email**: amadichituga@hotmail.com
+- **Phone**: +44 7471 796394
 
 ---
 
-**Ready to make an impact in the tech industry!** 🚀
+**Ready to make an impact in web and ecommerce development.**
+
+*Last Updated: November 2026*
