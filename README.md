@@ -75,7 +75,7 @@ The portfolio is customized with Henry Amadi Chituga's information:
 
 ### Professional Experience
 Current work history includes:
-- **General Operative** at Artifex Interior Systems Limited, Birmingham area, UK (May 2026 – Present)
+- **General Operative** at Artifex Interior Systems Limited, Birmingham area, UK (Mar 2026 – Present)
 - **Customer Service / Hospitality Assistant** at Unique Venue / Wilson Vale (Sep 2025 – Present)
 - **Helpdesk Support Analyst** at De-experience Global Limited, Remote (Jul 2024 – Sep 2024)
 
